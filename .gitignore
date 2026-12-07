@@ -1,0 +1,6 @@
+# Hasil build dan dependency otomatis ESP-IDF (jangan di-push ke GitHub)
+build/
+managed_components/
+.cache/
+sdkconfig
+sdkconfig.old
